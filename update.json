@@ -1,0 +1,4 @@
+{
+  "payload": "{\"app\":\"private_cashflow\",\"latestBuild\":8,\"latestVersion\":\"1.6.0\",\"minBuild\":1,\"apkUrl\":\"https://github.com/Vincentcapri/private-cashflow-releases/releases/download/v1.6.0/PrivateCashFlow-1.6.0.apk\",\"sha256\":\"b2f8ccf42a90fe098a4ff93b8a583e3d4f8bfb863e9bdf1663cb4032af001884\",\"size\":72851091,\"notes\":{\"en\":\"1.6.0\",\"id\":\"1.6.0\"},\"publishedAt\":\"2026-12-03T04:47:49.460971Z\"}",
+  "signature": "LdBfYIvOW8AZgNtwVt2AdhwXFPUA73dchcurZ57ta6W6NgnAwV7xmOEpqf8ZXX8YOC3JaXHLbARZ5BMyp5cPAg=="
+}
