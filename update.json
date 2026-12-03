@@ -1,4 +1,4 @@
 {
-  "payload": "{\"app\":\"private_cashflow\",\"latestBuild\":9,\"latestVersion\":\"1.7.0\",\"minBuild\":1,\"apkUrl\":\"https://github.com/Vincentcapri/private-cashflow-releases/releases/download/v1.7.0/PrivateCashFlow-1.7.0.apk\",\"sha256\":\"e85e91e982e27a7b3008bfc6ae187fc959b945688a2d5767e9e174c53de39c53\",\"size\":73490400,\"notes\":{\"en\":\"Bills menu and Notification\",\"id\":\"Menu Bill dan Notifikasi\"},\"publishedAt\":\"2026-12-03T06:40:43.121258Z\"}",
-  "signature": "Dl88oSAaMWJY/ZTLAFAI/SKUwdlgtG0x8ms92IDX70wQ/MoWFa3DWwhCrJY2jGEmANKNz7TDal4Th0ZEnkRLAA=="
+  "payload": "{\"app\":\"private_cashflow\",\"latestBuild\":11,\"latestVersion\":\"1.8.0\",\"minBuild\":1,\"apkUrl\":\"https://github.com/Vincentcapri/private-cashflow-releases/releases/download/v1.8.0/PrivateCashFlow-1.8.0.apk\",\"sha256\":\"2e2b9efc725fcc44eb89dd1d7d40138eb6e0483500ba0d93f6dd3166b9d83841\",\"size\":68674208,\"notes\":{\"en\":\"Help and tour\",\"id\":\"Help dan tour\"},\"publishedAt\":\"2026-12-03T12:32:00.876869Z\"}",
+  "signature": "CFDqhXXDVMsDoR9PLPU6nI/u+Rr7pZmZWMKBahcUJDead/oSoKSzgFHzkhSP3FLAJZ0opktMKo/OYwEmHadRDA=="
 }
