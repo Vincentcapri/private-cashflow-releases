@@ -1,4 +1,4 @@
 {
-  "payload": "{\"app\":\"private_cashflow\",\"latestBuild\":11,\"latestVersion\":\"1.8.0\",\"minBuild\":1,\"apkUrl\":\"https://github.com/Vincentcapri/private-cashflow-releases/releases/download/v1.8.0/PrivateCashFlow-1.8.0.apk\",\"sha256\":\"2e2b9efc725fcc44eb89dd1d7d40138eb6e0483500ba0d93f6dd3166b9d83841\",\"size\":68674208,\"notes\":{\"en\":\"Help and tour\",\"id\":\"Help dan tour\"},\"publishedAt\":\"2026-12-03T12:32:00.876869Z\"}",
-  "signature": "CFDqhXXDVMsDoR9PLPU6nI/u+Rr7pZmZWMKBahcUJDead/oSoKSzgFHzkhSP3FLAJZ0opktMKo/OYwEmHadRDA=="
+  "payload": "{\"app\":\"private_cashflow\",\"latestBuild\":12,\"latestVersion\":\"1.9.0\",\"minBuild\":1,\"apkUrl\":\"https://github.com/Vincentcapri/private-cashflow-releases/releases/download/v1.9.0/PrivateCashFlow-1.9.0.apk\",\"sha256\":\"756ba3dc29f37f0ae0c3611053b8f3b7ed6c1115589a624235469d6ef0341c4a\",\"size\":68903952,\"notes\":{\"en\":\"Debts and Receivables\",\"id\":\"Hutang dan Piutang\"},\"publishedAt\":\"2026-12-04T08:43:54.097401Z\"}",
+  "signature": "+N2AykSOaFjXWccre3Bw+djZl/Zt9UMzVPKVhMKBmVs9qsBduE9cj66gXdZPUCnJ4ZnfrISha4lnjnW4akAcCQ=="
 }
