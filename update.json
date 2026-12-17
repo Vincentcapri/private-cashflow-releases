@@ -1,4 +1,4 @@
 {
-  "payload": "{\"app\":\"private_cashflow\",\"latestBuild\":12,\"latestVersion\":\"1.9.0\",\"minBuild\":1,\"apkUrl\":\"https://github.com/Vincentcapri/private-cashflow-releases/releases/download/v1.9.0/PrivateCashFlow-1.9.0.apk\",\"sha256\":\"756ba3dc29f37f0ae0c3611053b8f3b7ed6c1115589a624235469d6ef0341c4a\",\"size\":68903952,\"notes\":{\"en\":\"Debts and Receivables\",\"id\":\"Hutang dan Piutang\"},\"publishedAt\":\"2026-12-04T08:43:54.097401Z\"}",
-  "signature": "+N2AykSOaFjXWccre3Bw+djZl/Zt9UMzVPKVhMKBmVs9qsBduE9cj66gXdZPUCnJ4ZnfrISha4lnjnW4akAcCQ=="
+  "payload": "{\"app\":\"private_cashflow\",\"latestBuild\":13,\"latestVersion\":\"1.9.1\",\"minBuild\":1,\"apkUrl\":\"https://github.com/Vincentcapri/private-cashflow-releases/releases/download/v1.9.1/PrivateCashFlow-1.9.1.apk\",\"sha256\":\"2e23a2b762691433c9c6093581809068ff1dea762c2bb241bc5a8c78f1318261\",\"size\":68903952,\"notes\":{\"en\":\"Fix debts menu\",\"id\":\"Perbaikan menu hutang\"},\"publishedAt\":\"2026-12-17T03:18:05.042782Z\"}",
+  "signature": "jNKB5RbD7ROX253qfJFb/KJGLls/ZvvVjYY1z+KyCeAYMOdBhG0T3f38s7n/KRPRAtJ90Z8oycDbsUHsFs2DBQ=="
 }
